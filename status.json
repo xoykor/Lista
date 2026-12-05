@@ -1,0 +1,1177 @@
+{
+  "generated_at": "2026-12-05T20:49:40.713Z",
+  "revision": "882b848c8baed90fecdcde2591718f9b17e4a061",
+  "upstream_revisions": {
+    "saimo": "e9e42057d854fc4119c52e2057624ad0b19bc52e",
+    "ramys": "f4b4856c89f78abd2894a0a86d44fe1f1ed83f32"
+  },
+  "inputs": {
+    "saimo-catalogo": 326,
+    "saimo-canais": 0,
+    "ramys-br01": 311594,
+    "ramys-br02": 0,
+    "ramys-br03": 0,
+    "ramys-br04": 0,
+    "ramys-vod": 316354,
+    "saimo-vod": 493626,
+    "saimo-metadata": {
+      "special_series_titles": 1902,
+      "special_series_episode_hits": 67724,
+      "genre_movie_titles": 26544,
+      "genre_series_titles": 9926,
+      "genre_movie_hits": 29329,
+      "genre_series_hits": 396386
+    }
+  },
+  "merged_items": 544440,
+  "published_items": 487375,
+  "omitted_by_size": 0,
+  "bytes": 76388855,
+  "hosting": "github-static",
+  "runtime_worker_dependency": false,
+  "fallback_index_base": "https://raw.githubusercontent.com/xoykor/Lista/static-fallback/fallback",
+  "artwork": {
+    "enabled": true,
+    "eligible_items": 486146,
+    "unique_titles": 52016,
+    "cache_hits": 51950,
+    "lookups": 66,
+    "matched": 66,
+    "not_found": 0,
+    "failed": 0,
+    "items_enriched": 406475,
+    "items_replaced_existing_logo": 271137,
+    "deferred_by_budget": 0,
+    "on_demand_import": {
+      "enabled": true,
+      "imported": 0,
+      "existing": 0,
+      "invalid": 0,
+      "received": 0,
+      "cursor": "1795973924957:tv|nosso planeta|",
+      "pages": 1,
+      "error": null
+    }
+  },
+  "cards": {
+    "version": "c12f2c5fd285",
+    "base": "https://raw.githubusercontent.com/xoykor/Lista/static-fallback/cards",
+    "entries": 457205,
+    "preferred_shard_prefix_length": 2,
+    "shard_prefix_lengths": [
+      1,
+      2
+    ],
+    "shards": 272
+  },
+  "failover": {
+    "version": "e5fea24d24d2",
+    "entries": 227886,
+    "cross_origin_entries": 39698,
+    "variants": 590695,
+    "shards": 256
+  },
+  "classification": {
+    "movie_keys": 34048,
+    "series_keys": 11334,
+    "ambiguous_movie_keys": 2339,
+    "ambiguous_series_keys": 151,
+    "enriched_movies": 14422,
+    "enriched_series": 85299,
+    "top_unclassified_raw_groups": [
+      {
+        "group": "Séries | Séries",
+        "count": 50700
+      },
+      {
+        "group": "Séries | SÉRIES / LEGENDADAS ⚡",
+        "count": 26372
+      },
+      {
+        "group": "Séries | SÉRIES | MEXICANAS",
+        "count": 9458
+      },
+      {
+        "group": "Filmes | Filmes",
+        "count": 5488
+      },
+      {
+        "group": "Séries | SÉRIES / OUTRAS PRODUTORAS ♻️",
+        "count": 5011
+      },
+      {
+        "group": "Séries | MALHAÇÃO ❤️",
+        "count": 3830
+      },
+      {
+        "group": "Séries | Séries | Reality",
+        "count": 3437
+      },
+      {
+        "group": "Séries | SÉRIES | OUTRAS PRODUTORAS",
+        "count": 2493
+      },
+      {
+        "group": "Filmes | FILMES / DRAMAS CURTOS ✖️",
+        "count": 2060
+      },
+      {
+        "group": "Filmes | FILMES | Dramas Curtos",
+        "count": 2032
+      },
+      {
+        "group": "Séries | SÉRIES / CRUNCHOROLL ⚔️",
+        "count": 1400
+      },
+      {
+        "group": "Filmes | FILMES / 4K ⭐",
+        "count": 1069
+      },
+      {
+        "group": "Filmes | FILMES | 4K UHD",
+        "count": 975
+      },
+      {
+        "group": "Séries | SÉRIES / ANIMADAS ⛺",
+        "count": 459
+      },
+      {
+        "group": "Séries | SÉRIES / APPLE PLUS ⚡",
+        "count": 312
+      },
+      {
+        "group": "Séries | SÉRIES / EM ALTA ⚡",
+        "count": 193
+      },
+      {
+        "group": "TV | RÁDIOS FM ✨",
+        "count": 186
+      },
+      {
+        "group": "Séries | SÉRIES | INDIANAS",
+        "count": 181
+      },
+      {
+        "group": "Séries | SÉRIES | SBT",
+        "count": 180
+      },
+      {
+        "group": "Séries | SÉRIES / SBT ⛺",
+        "count": 177
+      },
+      {
+        "group": "Séries | SÉRIES / SHORTS ™️",
+        "count": 166
+      },
+      {
+        "group": "Séries | SÉRIES / METAL HERO E SUPER SENTAIS 〽️",
+        "count": 112
+      },
+      {
+        "group": "TV | CANAIS: 24 HORAS ✨",
+        "count": 89
+      },
+      {
+        "group": "Séries | SÉRIES / UNIVER ☀️",
+        "count": 83
+      },
+      {
+        "group": "Filmes | 4K",
+        "count": 61
+      },
+      {
+        "group": "Filmes | FILMES | Legendados",
+        "count": 51
+      },
+      {
+        "group": "Filmes | Filmes | Música",
+        "count": 46
+      },
+      {
+        "group": "Filmes | FILMES / NATALINO ♥️",
+        "count": 27
+      },
+      {
+        "group": "TV | CANAIS: RECORD ✨",
+        "count": 24
+      },
+      {
+        "group": "TV | CANAIS: DISCOVERY ✨",
+        "count": 23
+      }
+    ],
+    "restricted_rows_removed": 1578
+  },
+  "health": {
+    "pools_checked": 298,
+    "dead_pools": [
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/bandsp",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/globodf",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/globomg",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/globorj",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/globors",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/globosp",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/recorddf",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/recordes",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/recordmg",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/recordrj",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/recordsp",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/redetv",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/sbtsp",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/tvcultura",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/cazetv",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/cazetv2",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/cazetv3",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/cazetv4",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/combate",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/disneyplus",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/disneyplus02",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/espn",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/espn2",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/espn3",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/espn4",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/espn5",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/espn6",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/getv",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/nsports",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/paramountplus",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/paramountplus02",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/paramountplus03",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/premiere2",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/premiere3",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/premiere4",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/premiere5",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/premiere6",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/premiere7",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/premiere8",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/premiereclubes",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/sportv",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/sportv2",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/sportv3",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/sportynet",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/sportynet1",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/sportynet2",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/sportynet3",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/xsports",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/disneyplus07",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/disneyplus08",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/disneyplus03",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/disneyplus04",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/disneyplus05",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/disneyplus06",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/bandnews",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/cnnbrasil",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/globonews",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/jovempannews",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/recordnews",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/cartoonnetwork",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/cartoonito",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/discoverykids",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/gloob",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/gloobinho",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/tvratimbum",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/aee",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/animalplanet",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/discoverychannel",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/discoveryhh",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/discoveryid",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/discoveryscience",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/discoverytheater",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/discoveryturbo",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/discoveryworld",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/history",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/history2",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/amc",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/amcseries",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/axn",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/cinemax",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/globoplaynovelas",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/hbo",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/hbofamily",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/hbomundi",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/hboplus",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/hbopop",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/hbosignature",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/hboxtreme",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/hbo2",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/megapix",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/sonychannel",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/space",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/studiouniversal",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/tcaction",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/tccult",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/tcfun",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/tcpipoca",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/tcpremium",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/tctouch",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/tnt",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/tntnovelas",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/tntseries",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/universaltv",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/usa",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/warner",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/adultswim",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "stmv1.transmissaodigital.com/blitstv/blitstv",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/foodnetwork",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/gnt",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/multishow",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/paramountplus04",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/tvevangelizar",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/paieterno",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/cancaonova",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/redegospel",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/redevida",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/tvaparecida",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/novotempo",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "passing-melinda-onomed1-d0cbec40.koyeb.app/stream",
+        "total": 72,
+        "statuses": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "key": "encontreaquix.org/series/3llohwk4g9/kwf099q30o",
+        "total": 496244,
+        "statuses": [
+          404,
+          404,
+          404,
+          404,
+          404
+        ]
+      },
+      {
+        "key": "animesfhd.net/api",
+        "total": 1807,
+        "statuses": [
+          403,
+          403,
+          403,
+          403,
+          403
+        ]
+      },
+      {
+        "key": "stg.gigaclass.top/uploads",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "64.31.23.207/series/96795792/50165825",
+        "total": 10,
+        "statuses": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "item_urls_tested": 50000,
+    "item_urls_dead": 171,
+    "removed_variants": 498566,
+    "removed_items": 57065,
+    "cached_dead_urls": 143
+  },
+  "taxonomy": {
+    "total": 487375,
+    "other_items": 70854,
+    "sections": {
+      "TV": {
+        "total": 995,
+        "categories": {
+          "Abertos": 147,
+          "Esportes": 139,
+          "Notícias": 30,
+          "Infantil": 20,
+          "Documentários": 21,
+          "Entretenimento": 147,
+          "Variedades": 41,
+          "Música": 7,
+          "Religiosos": 19,
+          "Educativo": 2,
+          "Internacional": 10,
+          "Regionais": 89,
+          "Outros": 323
+        }
+      },
+      "Filmes": {
+        "total": 55113,
+        "categories": {
+          "Ação": 5384,
+          "Aventura": 1243,
+          "Animação": 1797,
+          "Comédia": 6721,
+          "Crime": 1402,
+          "Documentário": 1473,
+          "Drama": 7095,
+          "Família": 546,
+          "Fantasia": 545,
+          "Ficção Científica": 1741,
+          "Guerra": 164,
+          "Mistério": 463,
+          "Romance": 877,
+          "Suspense": 1790,
+          "Terror": 2364,
+          "Faroeste": 260,
+          "Lançamentos": 12370,
+          "Nacional": 1149,
+          "Religiosos": 100,
+          "Outros": 7629
+        }
+      },
+      "Séries": {
+        "total": 431267,
+        "categories": {
+          "Netflix": 33559,
+          "Prime Video": 22897,
+          "Disney+": 16469,
+          "Max": 17505,
+          "Apple TV+": 6379,
+          "Paramount+": 9292,
+          "Globoplay": 18318,
+          "Crunchyroll": 6845,
+          "Star+": 4210,
+          "Discovery+": 8007,
+          "AMC+": 82,
+          "DirecTV": 3622,
+          "Funimation": 982,
+          "Claro Video": 222,
+          "Pluto TV": 122,
+          "Anime": 35802,
+          "Doramas": 19623,
+          "Novelas": 70993,
+          "Turcas": 36037,
+          "Nacional": 281,
+          "Ação": 4459,
+          "Animação": 3273,
+          "Comédia": 11563,
+          "Crime": 5609,
+          "Documentário": 2030,
+          "Drama": 18198,
+          "Família": 296,
+          "Mistério": 147,
+          "Outros": 62902,
+          "Ficção": 11266,
+          "Shows": 119,
+          "Infantil": 152,
+          "Guerra": 6
+        }
+      }
+    }
+  }
+}
