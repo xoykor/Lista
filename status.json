@@ -1,0 +1,999 @@
+{
+  "generated_at": "2026-12-12T06:06:31.347Z",
+  "revision": "882b848c8baed90fecdcde2591718f9b17e4a061",
+  "upstream_revisions": {
+    "saimo": "60362adf7b3ac2a75cc70539b7a9306115e7ae8e",
+    "ramys": "f4b4856c89f78abd2894a0a86d44fe1f1ed83f32"
+  },
+  "inputs": {
+    "saimo-catalogo": 414,
+    "saimo-canais": 0,
+    "ramys-br01": 311594,
+    "ramys-br02": 0,
+    "ramys-br03": 0,
+    "ramys-br04": 0,
+    "ramys-vod": 316354,
+    "saimo-vod": 495250,
+    "saimo-metadata": {
+      "special_series_titles": 1897,
+      "special_series_episode_hits": 67673,
+      "genre_movie_titles": 26520,
+      "genre_series_titles": 9916,
+      "genre_movie_hits": 29331,
+      "genre_series_hits": 397488
+    }
+  },
+  "merged_items": 545951,
+  "published_items": 489084,
+  "omitted_by_size": 0,
+  "bytes": 76704136,
+  "hosting": "github-static",
+  "runtime_worker_dependency": false,
+  "fallback_index_base": "https://raw.githubusercontent.com/xoykor/Lista/static-fallback/fallback",
+  "artwork": {
+    "enabled": true,
+    "eligible_items": 487817,
+    "unique_titles": 52176,
+    "cache_hits": 52142,
+    "lookups": 34,
+    "matched": 33,
+    "not_found": 1,
+    "failed": 0,
+    "items_enriched": 408069,
+    "items_replaced_existing_logo": 271283,
+    "deferred_by_budget": 0,
+    "on_demand_import": {
+      "enabled": true,
+      "imported": 0,
+      "existing": 0,
+      "invalid": 0,
+      "received": 0,
+      "cursor": "1795973924957:tv|nosso planeta|",
+      "pages": 1,
+      "error": null
+    }
+  },
+  "cards": {
+    "version": "22891ac9f3e8",
+    "base": "https://raw.githubusercontent.com/xoykor/Lista/static-fallback/cards",
+    "entries": 458838,
+    "preferred_shard_prefix_length": 2,
+    "shard_prefix_lengths": [
+      1,
+      2
+    ],
+    "shards": 272
+  },
+  "failover": {
+    "version": "849aab67003a",
+    "entries": 229963,
+    "cross_origin_entries": 43633,
+    "variants": 597355,
+    "shards": 256
+  },
+  "classification": {
+    "movie_keys": 34049,
+    "series_keys": 11342,
+    "ambiguous_movie_keys": 2339,
+    "ambiguous_series_keys": 151,
+    "enriched_movies": 14424,
+    "enriched_series": 85477,
+    "top_unclassified_raw_groups": [
+      {
+        "group": "Séries | Séries",
+        "count": 51182
+      },
+      {
+        "group": "Séries | SÉRIES / LEGENDADAS ⚡",
+        "count": 26372
+      },
+      {
+        "group": "Séries | SÉRIES | MEXICANAS",
+        "count": 9458
+      },
+      {
+        "group": "Filmes | Filmes",
+        "count": 5575
+      },
+      {
+        "group": "Séries | SÉRIES / OUTRAS PRODUTORAS ♻️",
+        "count": 5011
+      },
+      {
+        "group": "Séries | MALHAÇÃO ❤️",
+        "count": 3830
+      },
+      {
+        "group": "Séries | Séries | Reality",
+        "count": 3441
+      },
+      {
+        "group": "Séries | SÉRIES | OUTRAS PRODUTORAS",
+        "count": 2493
+      },
+      {
+        "group": "Filmes | FILMES / DRAMAS CURTOS ✖️",
+        "count": 2060
+      },
+      {
+        "group": "Filmes | FILMES | Dramas Curtos",
+        "count": 2032
+      },
+      {
+        "group": "Séries | SÉRIES / CRUNCHOROLL ⚔️",
+        "count": 1400
+      },
+      {
+        "group": "Filmes | FILMES / 4K ⭐",
+        "count": 1069
+      },
+      {
+        "group": "Filmes | FILMES | 4K UHD",
+        "count": 975
+      },
+      {
+        "group": "Séries | SÉRIES / ANIMADAS ⛺",
+        "count": 335
+      },
+      {
+        "group": "Séries | SÉRIES / APPLE PLUS ⚡",
+        "count": 312
+      },
+      {
+        "group": "Séries | SÉRIES / EM ALTA ⚡",
+        "count": 193
+      },
+      {
+        "group": "TV | RÁDIOS FM ✨",
+        "count": 186
+      },
+      {
+        "group": "Séries | SÉRIES | INDIANAS",
+        "count": 181
+      },
+      {
+        "group": "Séries | SÉRIES | SBT",
+        "count": 180
+      },
+      {
+        "group": "Séries | SÉRIES / SBT ⛺",
+        "count": 177
+      },
+      {
+        "group": "Séries | SÉRIES / SHORTS ™️",
+        "count": 166
+      },
+      {
+        "group": "Séries | SÉRIES / METAL HERO E SUPER SENTAIS 〽️",
+        "count": 112
+      },
+      {
+        "group": "TV | CANAIS: 24 HORAS ✨",
+        "count": 89
+      },
+      {
+        "group": "Séries | SÉRIES / UNIVER ☀️",
+        "count": 83
+      },
+      {
+        "group": "Filmes | 4K",
+        "count": 61
+      },
+      {
+        "group": "Filmes | FILMES | Legendados",
+        "count": 51
+      },
+      {
+        "group": "Filmes | Filmes | Música",
+        "count": 46
+      },
+      {
+        "group": "Filmes | FILMES / NATALINO ♥️",
+        "count": 27
+      },
+      {
+        "group": "TV | CANAIS: RECORD ✨",
+        "count": 24
+      },
+      {
+        "group": "TV | CANAIS: DISCOVERY ✨",
+        "count": 23
+      }
+    ],
+    "restricted_rows_removed": 1578
+  },
+  "health": {
+    "pools_checked": 272,
+    "dead_pools": [
+      {
+        "key": "offthesun.net/live/Q95xJg/7gkKXe",
+        "total": 326,
+        "statuses": [
+          403,
+          0,
+          403,
+          403,
+          403
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918524/WRGsqkWZSxOhI6zp01niLQ",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918524/IllFNycwCG7Qt5dnHuCIyg",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918527/8y3yGGrWBhpJcgTk6533RA",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918528/NngwwrA05M8dKvhhreB6Rw",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918528/GqwhdhHeEhIPoAGpBV7muQ",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918530/Ck61Ijo_bznvQ4x8CkIEGQ",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918530/AbWlOyaXtLodGermNNSdag",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918530/EDrPna7tj2hsYDTmUhVRvQ",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918530/m6UJ4V-mSSqRktfjTYxQ2w",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918530/unFpW7poAPrxfObsV7t30w",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918530/pHqycQVuG7tIlK9hhVIXVw",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918532/Nt1GiYgnhl-AEkYLs1OI-g",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918532/TjTKc6C96QbMBQzgvvaIfw",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918523/F7mtqrsq6dMVANXN67ESow",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918524/GRgO2JGspjc2xoALOUJHuQ",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918524/Rvtx2Q8Q5fo8anMynkaJ1g",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918527/V-nlpciKd54nfFUZBEFr6A",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918527/koReUH2d1OP0pJU4BxhBig",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918527/aP6oCfNMPcBJAE4jEjGwEw",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918527/JhsoUXy0heZ6-ve_6j4uTQ",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918527/P0qa0aSPljpmZ2vkdcoYow",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918528/-X8_CqcY3zxk49ULztm0fg",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918528/Chg8Nw1pxU9ySAspaxw1JA",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918528/QoXgF_QTDW6WPaOYzDcNFQ",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918528/3C-9B7IXFQgUsCnQ38wKvA",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796790974/FvgFSRiHUq9AUDTo1PNPTg",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918533/Fn5P-3fGzun2Nkw5kV2P0Q",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918524/SiiKGMXh3AjzLyQy4jqpkQ",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918522/x4FVNG_3ZfBpPBhgaK5EAw",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918523/8XHbyztSigv3Dl5BlYkjjQ",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918523/mnhZks4_gLJlDV6EJAFs7g",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918527/eG9o_ZmNlyom8Jd0aF7fPQ",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918528/NJ7YLLRT6z09WnI29JNEWA",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918531/2cMUtOZBn3WByX8kkJLhQg",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918519/NuIH9AvuxV9qT3V30MpfdQ",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918522/ustac1VXr_pY8LBFlgvVtg",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918523/qOK1BrJYpHUweL4rQ2l2Vw",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918522/XLlo1yz2XEtZ0R58kYhtRQ",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918525/ENHAw28JO-6ezjEAadIb6w",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918527/6Fg4S-U5RhBLL4Clkd_3Gg",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918532/K6KeUV2rh73oNK70miDzfA",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918533/ZqJgQMDc-C36cBqm_rmJXg",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918519/6PRahKu1Fuwr4In-h3oJ_Q",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918527/hCeH_MUBxynlOtSPRh0gEg",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918527/amSvQQSOEbCKjX0qQAXXhw",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918523/s9Ykb62oTrprPkg-xvjxow",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918522/pklPH1szQlaZBf8v4TrAcQ",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918522/az4aKkBDamITOlp-bX6-ig",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918522/vL60YNlBaIP8LthbTNraZA",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918522/HQFVmZddbr0Q7izLlUSQJQ",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918525/6IHufIXTJ5HIfWjF4E7x4Q",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918525/RJNZanAMCQPbdm1iuxSyoQ",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918524/zJJy5VXCFxVePQT24Glayg",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918523/VjsX1vy56hsE7AVw71aPmw",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918525/aG6LmrkGqYr1nPf4K54zyA",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918524/utsAKT2ifUcrekX9fG2Y0w",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918525/zSq3Or0kbztJCc0RUlv-YQ",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918525/LJKTsj60NlY1LphZ-NwUAg",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918526/Ra_hyyfs0u4pkgHbOaQVWw",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918526/Nb8e-vSLnb6aiTZn0JsvAw",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918524/kKLAKHXMUqiJmo-J2aBIVg",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918526/sGjxOmLzSlqd2_5bE7KTxQ",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918527/cT48rco3NVc1Z4kPxl1nzQ",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918530/LoHoWK-kSN_PAJc6g_5rew",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918531/3PrLwxDFzxw28JNA-wnk3A",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918531/cRlqAS1jz5x3eqTBFGmzmg",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918531/a8s5tdoQHMovddJf6_2R4Q",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918533/RnwKYToI85sk61Cb0g0ZCg",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918533/7ME3F6tI_QhxefApqzBu7Q",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918533/HkpRAxIjTH4kDSpyDC6ksA",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918524/f3fQkGYy7sCU0Pegj1WaLA",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918525/RbNtMug82wALY9kOz0U8TQ",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918525/ERYoiv19d9Ko6QLs-RXFlg",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918527/DbOR_KjDe-OuoXF0lCfazw",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "stmv1.transmissaodigital.com/blitstv/blitstv",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918523/4ntSBKnFFcaSwDX9QKLd9w",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918524/MJqCG7rOdmtRiBC2_9y8FA",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918525/V38p5zephoCXRnHYja7oSA",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918529/ZIhrIrpZyM090vnEfeyuSA",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918529/gIQLiPurifOK8ctiwmne4Q",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918531/7DDOS551ZhmSuD8Ckqgopg",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918531/XvTCgd67YQn84Zc-cv2rBQ",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918532/aeHAlkTtzh2XaiEjZUj82w",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918533/m2QKXMN1OZ4FPy8RKFvFxw",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918519/bGzsWj4f-AgYgxU0aPGP6A",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918519/m7tIhJMhDdeZMuli-7Botw",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918522/FEH8MrLfLwp_h6Mu9Xu7FA",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918526/o-osoHLfEqkkbHTXFmTIzA",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918529/dZBTY0MrqnhZAK9HqEZSKg",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918532/MYQKuBAbg8E2rBQmGuBn1Q",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1796918533/g6dmSUqAF7fX3jMfWyEITg",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "passing-melinda-onomed1-d0cbec40.koyeb.app/stream",
+        "total": 72,
+        "statuses": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "key": "encontreaquix.org/series/3llohwk4g9/kwf099q30o",
+        "total": 496221,
+        "statuses": [
+          404,
+          404,
+          404,
+          404,
+          404
+        ]
+      },
+      {
+        "key": "animesfhd.net/api",
+        "total": 1807,
+        "statuses": [
+          403,
+          403,
+          403,
+          403,
+          403
+        ]
+      },
+      {
+        "key": "stg.gigaclass.top/uploads",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "64.31.23.207/series/96795792/50165825",
+        "total": 10,
+        "statuses": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "item_urls_tested": 50000,
+    "item_urls_dead": 165,
+    "removed_variants": 498865,
+    "removed_items": 56867,
+    "cached_dead_urls": 169
+  },
+  "taxonomy": {
+    "total": 489084,
+    "other_items": 71462,
+    "sections": {
+      "TV": {
+        "total": 1034,
+        "categories": {
+          "Abertos": 173,
+          "Esportes": 151,
+          "Notícias": 30,
+          "Infantil": 21,
+          "Documentários": 20,
+          "Entretenimento": 151,
+          "Variedades": 41,
+          "Música": 8,
+          "Religiosos": 19,
+          "Educativo": 2,
+          "Internacional": 11,
+          "Regionais": 72,
+          "Outros": 335
+        }
+      },
+      "Filmes": {
+        "total": 55226,
+        "categories": {
+          "Ação": 5384,
+          "Aventura": 1243,
+          "Animação": 1797,
+          "Comédia": 6721,
+          "Crime": 1402,
+          "Documentário": 1473,
+          "Drama": 7094,
+          "Família": 546,
+          "Fantasia": 545,
+          "Ficção Científica": 1742,
+          "Guerra": 164,
+          "Mistério": 463,
+          "Romance": 877,
+          "Suspense": 1790,
+          "Terror": 2366,
+          "Faroeste": 260,
+          "Lançamentos": 12370,
+          "Nacional": 1149,
+          "Religiosos": 100,
+          "Outros": 7740
+        }
+      },
+      "Séries": {
+        "total": 432824,
+        "categories": {
+          "Netflix": 33576,
+          "Prime Video": 22916,
+          "Disney+": 16475,
+          "Max": 17507,
+          "Apple TV+": 6386,
+          "Paramount+": 9293,
+          "Globoplay": 18327,
+          "Crunchyroll": 6852,
+          "Star+": 4210,
+          "Discovery+": 8007,
+          "AMC+": 82,
+          "DirecTV": 3622,
+          "Funimation": 982,
+          "Claro Video": 222,
+          "Pluto TV": 122,
+          "Anime": 36401,
+          "Doramas": 19653,
+          "Novelas": 71088,
+          "Turcas": 36036,
+          "Nacional": 281,
+          "Ação": 4463,
+          "Animação": 3329,
+          "Comédia": 11634,
+          "Crime": 5627,
+          "Documentário": 2034,
+          "Drama": 18211,
+          "Família": 296,
+          "Mistério": 147,
+          "Outros": 63387,
+          "Ficção": 11381,
+          "Shows": 119,
+          "Infantil": 152,
+          "Guerra": 6
+        }
+      }
+    }
+  }
+}
