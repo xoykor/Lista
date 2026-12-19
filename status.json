@@ -1,0 +1,602 @@
+{
+  "generated_at": "2026-12-19T17:24:12.740Z",
+  "revision": "882b848c8baed90fecdcde2591718f9b17e4a061",
+  "upstream_revisions": {
+    "saimo": "de52a486f90afc40764bd258673b5d5195916a39",
+    "ramys": "f4b4856c89f78abd2894a0a86d44fe1f1ed83f32"
+  },
+  "inputs": {
+    "saimo-catalogo": 398,
+    "saimo-canais": 0,
+    "ramys-br01": 311594,
+    "ramys-br02": 0,
+    "ramys-br03": 0,
+    "ramys-br04": 0,
+    "ramys-vod": 316354,
+    "saimo-vod": 491652,
+    "saimo-metadata": {
+      "special_series_titles": 1875,
+      "special_series_episode_hits": 68182,
+      "genre_movie_titles": 24305,
+      "genre_series_titles": 9711,
+      "genre_movie_hits": 27322,
+      "genre_series_hits": 398311
+    }
+  },
+  "merged_items": 544724,
+  "published_items": 483456,
+  "omitted_by_size": 0,
+  "bytes": 75948631,
+  "hosting": "github-static",
+  "runtime_worker_dependency": false,
+  "fallback_index_base": "https://raw.githubusercontent.com/xoykor/Lista/static-fallback/fallback",
+  "artwork": {
+    "enabled": true,
+    "eligible_items": 482882,
+    "unique_titles": 52240,
+    "cache_hits": 51522,
+    "lookups": 718,
+    "matched": 0,
+    "not_found": 718,
+    "failed": 0,
+    "items_enriched": 405024,
+    "items_replaced_existing_logo": 270077,
+    "deferred_by_budget": 0,
+    "on_demand_import": {
+      "enabled": true,
+      "imported": 0,
+      "existing": 0,
+      "invalid": 0,
+      "received": 0,
+      "cursor": "1797207396994:movie|rio|",
+      "pages": 1,
+      "error": null
+    }
+  },
+  "cards": {
+    "version": "7ece6c15ec64",
+    "base": "https://raw.githubusercontent.com/xoykor/Lista/static-fallback/cards",
+    "entries": 453991,
+    "preferred_shard_prefix_length": 2,
+    "shard_prefix_lengths": [
+      1,
+      2
+    ],
+    "shards": 272
+  },
+  "failover": {
+    "version": "1739b9063911",
+    "entries": 232446,
+    "cross_origin_entries": 46766,
+    "variants": 606101,
+    "shards": 256
+  },
+  "classification": {
+    "movie_keys": 34048,
+    "series_keys": 11337,
+    "ambiguous_movie_keys": 2340,
+    "ambiguous_series_keys": 151,
+    "enriched_movies": 14119,
+    "enriched_series": 85200,
+    "top_unclassified_raw_groups": [
+      {
+        "group": "Séries | Séries",
+        "count": 49623
+      },
+      {
+        "group": "Séries | SÉRIES / LEGENDADAS ⚡",
+        "count": 26372
+      },
+      {
+        "group": "Séries | SÉRIES | MEXICANAS",
+        "count": 9458
+      },
+      {
+        "group": "Filmes | Filmes",
+        "count": 5257
+      },
+      {
+        "group": "Séries | SÉRIES / OUTRAS PRODUTORAS ♻️",
+        "count": 5011
+      },
+      {
+        "group": "Séries | MALHAÇÃO ❤️",
+        "count": 3830
+      },
+      {
+        "group": "Séries | Séries | Reality",
+        "count": 3438
+      },
+      {
+        "group": "Séries | SÉRIES | OUTRAS PRODUTORAS",
+        "count": 2493
+      },
+      {
+        "group": "Filmes | FILMES / DRAMAS CURTOS ✖️",
+        "count": 2060
+      },
+      {
+        "group": "Filmes | FILMES | Dramas Curtos",
+        "count": 2032
+      },
+      {
+        "group": "Séries | SÉRIES / CRUNCHOROLL ⚔️",
+        "count": 1400
+      },
+      {
+        "group": "Filmes | FILMES / 4K ⭐",
+        "count": 1070
+      },
+      {
+        "group": "Filmes | FILMES | 4K UHD",
+        "count": 976
+      },
+      {
+        "group": "Séries | SÉRIES / ANIMADAS ⛺",
+        "count": 335
+      },
+      {
+        "group": "Séries | SÉRIES / APPLE PLUS ⚡",
+        "count": 312
+      },
+      {
+        "group": "Séries | SÉRIES / EM ALTA ⚡",
+        "count": 193
+      },
+      {
+        "group": "TV | RÁDIOS FM ✨",
+        "count": 186
+      },
+      {
+        "group": "Séries | SÉRIES | INDIANAS",
+        "count": 181
+      },
+      {
+        "group": "Séries | SÉRIES | SBT",
+        "count": 180
+      },
+      {
+        "group": "Séries | SÉRIES / SBT ⛺",
+        "count": 177
+      },
+      {
+        "group": "Séries | SÉRIES / SHORTS ™️",
+        "count": 166
+      },
+      {
+        "group": "Séries | SÉRIES / METAL HERO E SUPER SENTAIS 〽️",
+        "count": 112
+      },
+      {
+        "group": "TV | CANAIS: 24 HORAS ✨",
+        "count": 89
+      },
+      {
+        "group": "Séries | SÉRIES / UNIVER ☀️",
+        "count": 83
+      },
+      {
+        "group": "Filmes | 4K",
+        "count": 61
+      },
+      {
+        "group": "Filmes | FILMES | Legendados",
+        "count": 51
+      },
+      {
+        "group": "Filmes | Filmes | Música",
+        "count": 46
+      },
+      {
+        "group": "Filmes | FILMES / NATALINO ♥️",
+        "count": 27
+      },
+      {
+        "group": "TV | CANAIS: RECORD ✨",
+        "count": 24
+      },
+      {
+        "group": "TV | CANAIS: DISCOVERY ✨",
+        "count": 23
+      }
+    ],
+    "restricted_rows_removed": 1576
+  },
+  "health": {
+    "pools_checked": 213,
+    "dead_pools": [
+      {
+        "key": "encontreaquix.org/3llohwk4g9/kwf099q30o",
+        "total": 1073,
+        "statuses": [
+          502,
+          404,
+          404,
+          0,
+          404
+        ]
+      },
+      {
+        "key": "offthesun.net/live/Q95xJg/7gkKXe",
+        "total": 321,
+        "statuses": [
+          403,
+          0,
+          403,
+          403,
+          403
+        ]
+      },
+      {
+        "key": "nexustvplay.bbroot.com/live",
+        "total": 69,
+        "statuses": [
+          0,
+          502,
+          502,
+          502,
+          502
+        ]
+      },
+      {
+        "key": "passing-melinda-onomed1-d0cbec40.koyeb.app/stream",
+        "total": 46,
+        "statuses": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "key": "encontreaquix.org/series/3llohwk4g9/kwf099q30o",
+        "total": 495502,
+        "statuses": [
+          0,
+          404,
+          404,
+          404,
+          404
+        ]
+      },
+      {
+        "key": "video.wixstatic.com/video/2fff9b_aad4d65711204eeb983bf9733b0e68d4",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "video.wixstatic.com/video/2fff9b_cffcab51c02946ca925cfaf683601161",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "video.wixstatic.com/video/2fff9b_937a61db962b4a219861eaa69ceb8407",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "video.wixstatic.com/video/2fff9b_ac6f100b6cab49ed93a690fe77ce61db",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "video.wixstatic.com/video/2fff9b_b20e3f6ba7fc45c6ba1a3833217dafab",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "beta.assistiranimes.net/blogger",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "video.wixstatic.com/video/c50957_ca292bc4aca64f889ead005a20dde7c3",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "video.wixstatic.com/video/c50957_faf61f858b954b6abfe3028e527dbec7",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "video.wixstatic.com/video/c50957_4e09da0914f14cdc8edaa425dfa96a28",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "video.wixstatic.com/video/c50957_00252e9007444a87b08e4c08ae2b150f",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "video.wixstatic.com/video/c50957_2e0290963db94d27896af4beb907cbdf",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "video.wixstatic.com/video/c50957_2e669792983d42e7ba92906f86f3544f",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "video.wixstatic.com/video/c50957_8c3a60ab190145e8a558036024d81e93",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "video.wixstatic.com/video/c50957_bfbc7d4c1f28468e877b2b84097b4040",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "video.wixstatic.com/video/c50957_dc24fedc75524597bfa868665158a57f",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "video.wixstatic.com/video/c50957_f2952baa770b442392a9362c769600b3",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "video.wixstatic.com/video/c50957_9a05d71d65da4716891bde689ce7c72c",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "video.wixstatic.com/video/c50957_94067fe2aea049449fbe1270dca973e6",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "video.wixstatic.com/video/c50957_ae0d4eea53fa4ccf94d9ed851acf1a65",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "video.wixstatic.com/video/c50957_8b28381af57f4e7ea790591d17844ade",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "video.wixstatic.com/video/c50957_51b0381892db4d38af9ae8242b705131",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "video.wixstatic.com/video/c50957_ee479390c17f43caa769b4dea6847441",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "video.wixstatic.com/video/c50957_a614c5c1e5664c2c8f51b10280d3875e",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "video.wixstatic.com/video/c50957_f54476250fa04b7b997955ea3b7255fd",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "video.wixstatic.com/video/c50957_9ad869ad103c4927b0baf6bdeccd9f22",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "video.wixstatic.com/video/c50957_e4b57afa02ef4d6f834b79ba527c063f",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "video.wixstatic.com/video/c50957_2901e082a125471cbd60ce61dc1301dd",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "video.wixstatic.com/video/c50957_a0edbd6e62b544df823bc25185699b2b",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "video.wixstatic.com/video/c50957_77eba522e89644efa4f72a6b266bd396",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "video.wixstatic.com/video/c50957_1deddfeb5e4546d792692f47cc9549f9",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "stg.gigaclass.top/uploads",
+        "total": 5,
+        "statuses": [
+          404,
+          404,
+          404
+        ]
+      },
+      {
+        "key": "cdn-sv01.maximaimg.online/stream",
+        "total": 12,
+        "statuses": [
+          403,
+          403,
+          403
+        ]
+      },
+      {
+        "key": "animesfhd.net/api",
+        "total": 1806,
+        "statuses": [
+          403,
+          403,
+          403,
+          403,
+          403
+        ]
+      },
+      {
+        "key": "64.31.23.207/series/96795792/50165825",
+        "total": 10,
+        "statuses": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "item_urls_tested": 50000,
+    "item_urls_dead": 1681,
+    "removed_variants": 505593,
+    "removed_items": 61268,
+    "cached_dead_urls": 2068
+  },
+  "taxonomy": {
+    "total": 483456,
+    "other_items": 68447,
+    "sections": {
+      "TV": {
+        "total": 341,
+        "categories": {
+          "Abertos": 111,
+          "Esportes": 80,
+          "Notícias": 14,
+          "Infantil": 13,
+          "Documentários": 12,
+          "Entretenimento": 43,
+          "Variedades": 33,
+          "Música": 4,
+          "Religiosos": 5,
+          "Educativo": 2,
+          "Internacional": 1,
+          "Outros": 23
+        }
+      },
+      "Filmes": {
+        "total": 54758,
+        "categories": {
+          "Ação": 5355,
+          "Aventura": 1238,
+          "Animação": 1795,
+          "Comédia": 6701,
+          "Crime": 1389,
+          "Documentário": 1443,
+          "Drama": 7055,
+          "Família": 546,
+          "Fantasia": 543,
+          "Ficção Científica": 1713,
+          "Guerra": 164,
+          "Mistério": 455,
+          "Romance": 876,
+          "Suspense": 1776,
+          "Terror": 2362,
+          "Faroeste": 259,
+          "Lançamentos": 12366,
+          "Nacional": 1149,
+          "Religiosos": 100,
+          "Outros": 7473
+        }
+      },
+      "Séries": {
+        "total": 428357,
+        "categories": {
+          "Netflix": 33583,
+          "Prime Video": 22914,
+          "Disney+": 16466,
+          "Max": 17507,
+          "Apple TV+": 6386,
+          "Paramount+": 9293,
+          "Globoplay": 18332,
+          "Crunchyroll": 6860,
+          "Star+": 4210,
+          "Discovery+": 8001,
+          "AMC+": 82,
+          "DirecTV": 3622,
+          "Funimation": 982,
+          "Claro Video": 222,
+          "Pluto TV": 122,
+          "Anime": 37096,
+          "Doramas": 18967,
+          "Novelas": 70971,
+          "Turcas": 34676,
+          "Nacional": 281,
+          "Ação": 4428,
+          "Animação": 3352,
+          "Comédia": 11501,
+          "Crime": 5600,
+          "Documentário": 2029,
+          "Drama": 17807,
+          "Família": 296,
+          "Mistério": 146,
+          "Outros": 60951,
+          "Ficção": 11397,
+          "Shows": 119,
+          "Infantil": 152,
+          "Guerra": 6
+        }
+      }
+    }
+  }
+}
