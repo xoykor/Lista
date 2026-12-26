@@ -1,0 +1,1745 @@
+{
+  "generated_at": "2026-12-26T17:59:42.588Z",
+  "revision": "882b848c8baed90fecdcde2591718f9b17e4a061",
+  "upstream_revisions": {
+    "saimo": "83edd56ac70cdeba56271bb36220daa65a2660a6",
+    "ramys": "d61a2be44c1a5214ed3fb31b18d31663c91bb4c5"
+  },
+  "inputs": {
+    "saimo-catalogo": 392,
+    "saimo-canais": 0,
+    "ramys-br01": 290222,
+    "ramys-br02": 286526,
+    "ramys-br03": 52290,
+    "ramys-br04": 52290,
+    "ramys-vod": 316354,
+    "saimo-vod": 492769,
+    "saimo-metadata": {
+      "special_series_titles": 2452,
+      "special_series_episode_hits": 76370,
+      "genre_movie_titles": 24403,
+      "genre_series_titles": 9660,
+      "genre_movie_hits": 27293,
+      "genre_series_hits": 400951
+    }
+  },
+  "merged_items": 536225,
+  "published_items": 448023,
+  "omitted_by_size": 0,
+  "bytes": 75479579,
+  "hosting": "github-static",
+  "runtime_worker_dependency": false,
+  "fallback_index_base": "https://raw.githubusercontent.com/xoykor/Lista/static-fallback/fallback",
+  "artwork": {
+    "enabled": true,
+    "eligible_items": 445284,
+    "unique_titles": 55060,
+    "cache_hits": 54876,
+    "lookups": 184,
+    "matched": 182,
+    "not_found": 2,
+    "failed": 0,
+    "items_enriched": 376381,
+    "items_replaced_existing_logo": 288418,
+    "deferred_by_budget": 0,
+    "on_demand_import": {
+      "enabled": true,
+      "imported": 0,
+      "existing": 0,
+      "invalid": 0,
+      "received": 0,
+      "cursor": "1798010581806:movie|ninjababy|",
+      "pages": 1,
+      "error": null
+    }
+  },
+  "cards": {
+    "version": "15bac7a489bb",
+    "base": "https://raw.githubusercontent.com/xoykor/Lista/static-fallback/cards",
+    "entries": 429527,
+    "preferred_shard_prefix_length": 2,
+    "shard_prefix_lengths": [
+      1,
+      2
+    ],
+    "shards": 272
+  },
+  "failover": {
+    "version": "65f36e14dc8c",
+    "entries": 324823,
+    "cross_origin_entries": 80581,
+    "variants": 840918,
+    "shards": 256
+  },
+  "classification": {
+    "movie_keys": 37343,
+    "series_keys": 11806,
+    "ambiguous_movie_keys": 2103,
+    "ambiguous_series_keys": 123,
+    "enriched_movies": 35129,
+    "enriched_series": 110644,
+    "top_unclassified_raw_groups": [
+      {
+        "group": "Séries | Séries",
+        "count": 39279
+      },
+      {
+        "group": "Filmes | Filmes | Legendados⚡PLUS",
+        "count": 19280
+      },
+      {
+        "group": "Séries | SÉRIES | MEXICANAS",
+        "count": 9458
+      },
+      {
+        "group": "Séries | SÉRIES / MEXICANAS ⚜️",
+        "count": 5379
+      },
+      {
+        "group": "Séries | Mexicanas",
+        "count": 5379
+      },
+      {
+        "group": "Filmes | Filmes",
+        "count": 4851
+      },
+      {
+        "group": "Séries | Séries | Reality",
+        "count": 3068
+      },
+      {
+        "group": "Séries | SÉRIES / OUTRAS PRODUTORAS ♻️",
+        "count": 2766
+      },
+      {
+        "group": "Séries | Outras Produtoras",
+        "count": 2371
+      },
+      {
+        "group": "Séries | SÉRIES | OUTRAS PRODUTORAS",
+        "count": 2177
+      },
+      {
+        "group": "Filmes | FILMES / DRAMAS CURTOS ✖️",
+        "count": 2059
+      },
+      {
+        "group": "Filmes | Dramas Curtos",
+        "count": 2059
+      },
+      {
+        "group": "Filmes | FILMES | Dramas Curtos",
+        "count": 2031
+      },
+      {
+        "group": "Séries | SÉRIES / APPLE PLUS ⚡",
+        "count": 1971
+      },
+      {
+        "group": "Filmes | 4K",
+        "count": 1111
+      },
+      {
+        "group": "Filmes | FILMES / 4K ⭐",
+        "count": 949
+      },
+      {
+        "group": "Filmes | FILMES | 4K UHD",
+        "count": 859
+      },
+      {
+        "group": "Filmes | Filmes | Reels Shorts⚡PLUS",
+        "count": 696
+      },
+      {
+        "group": "Filmes | Filmes | Música⚡PLUS",
+        "count": 356
+      },
+      {
+        "group": "Séries | Canais ⫸ Series 24h",
+        "count": 344
+      },
+      {
+        "group": "Séries | SÉRIES : PEDIDOS",
+        "count": 299
+      },
+      {
+        "group": "Filmes | Filmes | UHD 4K⚡PLUS",
+        "count": 242
+      },
+      {
+        "group": "Filmes | Filmes | CinemaTV⚡PLUS",
+        "count": 216
+      },
+      {
+        "group": "TV | RÁDIOS FM ✨",
+        "count": 186
+      },
+      {
+        "group": "Séries | SÉRIES / INDIANAS ⚜️",
+        "count": 181
+      },
+      {
+        "group": "Séries | Indianas",
+        "count": 181
+      },
+      {
+        "group": "Séries | SÉRIES | INDIANAS",
+        "count": 181
+      },
+      {
+        "group": "Séries | SÉRIES / SBT ⛺",
+        "count": 180
+      },
+      {
+        "group": "Séries | SBT",
+        "count": 180
+      },
+      {
+        "group": "Séries | SÉRIES | SBT",
+        "count": 180
+      }
+    ],
+    "restricted_rows_removed": 25085
+  },
+  "health": {
+    "pools_checked": 450,
+    "dead_pools": [
+      {
+        "key": "offthesun.net/live/Q95xJg/7gkKXe",
+        "total": 310,
+        "statuses": [
+          403,
+          0,
+          403,
+          403,
+          403
+        ]
+      },
+      {
+        "key": "airloo.click:8880/20264972071740",
+        "total": 710,
+        "statuses": [
+          403,
+          0,
+          403,
+          403,
+          403
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798257976/HHzEZ0EP34N8FBUdj7wW3Q",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265174/8MtfgOKKKXXz4WDjkWb_1Q",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265177/t1KwLCXh_lkuUu8ee4L-vA",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265177/xvsTQ8M7LYCZ5JTgI7X7_A",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265181/U_Rb0Ewhwu_SMcIyXs3M3w",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798261584/KczNwikErI8LSvnfaPPprA",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265181/tyv5LTDqamYZUSwOIWEMcw",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265183/zaaLoT37vgEtshdYPc4F9Q",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265180/WBen1R2y9Cr3esciSQMERQ",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798261583/S2EYm4ekU6JsN8xRGMEUMg",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265180/1dO1R4Yf6VbeQHVMqsyJSQ",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265180/7FZrcBMc2NcoTX_1X8jPnA",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265180/PWUxjX-c473m7sGY6xiSKg",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265183/tmbDy_UDX-vD2tEvlnXtjw",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265183/4EX3A5NOfwpoyvO5nXYsgQ",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265173/BXR5Ytfj2hx-8kHAO5ZIXA",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265175/QCZSVZ0XKLjW05aA3hgeng",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265181/h9BoggpHgvL2C3e2cNnWfA",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265182/_PDErGuIbhw_JaDaaafVvg",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798261576/cOLpJBS9N3BuMVVGRLaITA",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798261576/3SSiZ2lVKYbvn1pzWO0Czw",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265175/bWP_seULQZCp_qDTNuWC3Q",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265183/k3vwV0C19-MD4kCcGApGqA",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798261576/hRuecr9xL6syGjUikIDLKg",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265175/CCXPqYc36d_uJbkNZqPkfA",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265175/1pfVbXuiwNI1korgeUNEMA",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265175/zEkc3LlFxsR0GCcOhdGqOw",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265175/IAW2dqsjsaadKrEweFNQ_A",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265178/kWRx-UrJkjo7xV4QEmztyg",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798261576/dTT2nOXt5kgufkHw8RAPQQ",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265178/CsgGgYO5lTnO5KaLftOexg",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265178/ZaT7qkuT2QIZ2Ux9REXMBQ",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265178/IAqQ5PkatDuswmv4NTRE_A",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265178/O9HCUGkEMyLHYOddllMREg",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265178/VBkFow3HXhvggmMZCVMFWQ",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265178/BcQxI6WRb_4dOJM5YYNEVQ",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265183/kRnmVWVT8Wo5VghctHe23Q",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265183/vOAfkR-f8K_VeyW48tJCqA",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265183/9-Orofw31A3l75NCSNMUOQ",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265183/5X9OfKgaX4CPKNjvMXXrCQ",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265183/4jmw6yI3FaGbWBMIgl5vbg",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265173/1X6NAhCD2T47HtyHVKpN2Q",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265178/nPxexWRl4pkXoppY4KDaXg",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265181/3TGSbFT62i29omUpG7SUqA",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265184/xnYxu_jB2JYN0B76jKKkhg",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265174/VrGSV7FNhNRF4QKIbZzTSw",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265181/eXtdaDc23dFh87wN5mBKHA",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "hls.redecanaisby.cv:8443/live/1798265183/SmSUWXVQ1QJLsdPN1hN8ew",
+        "total": 1,
+        "statuses": [
+          410
+        ]
+      },
+      {
+        "key": "nixplay.lat/movie/saimo-vods/221097",
+        "total": 22992,
+        "statuses": [
+          401,
+          401,
+          401,
+          401,
+          401
+        ]
+      },
+      {
+        "key": "airloo.click:8880/movie/20264972071740/185660543698",
+        "total": 32738,
+        "statuses": [
+          403,
+          403,
+          403,
+          403,
+          403
+        ]
+      },
+      {
+        "key": "speed2.megafilmeshd9.com/midia/speed-4",
+        "total": 4,
+        "statuses": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "key": "passing-melinda-onomed1-d0cbec40.koyeb.app/stream",
+        "total": 46,
+        "statuses": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "key": "jzddkefw9oeu0.corporatestrategy.sbs/551lgwlbaa5pe/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "drrh37sqosrl.ecommerceenablement.shop/UuPRIY08TwydO/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "qcsh3mkrd1sg2.platformengineering.space/iDBng12Dpb7cLNap/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "i60k6cbfsa8z.creatorpresence.cyou/yEbrSpZaZQvW6/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "drrh37sqosrl.organizationaldesign.sbs/xcjcmoh7mtij/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "drrh37sqosrl.virtualmanagement.site/dwjdqozeoybz/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "drrh37sqosrl.mediaexpression.cyou/3wegyoxZ9JubI3z/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "i60k6cbfsa8z.commerceenablement.shop/galk8e9m4l6if/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "g6m5vwc8rl.cloudscalability.space/xcjcmoh7mtij/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "i60k6cbfsa8z.systemorchestration.space/galk8e9m4l6if/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "qcsh3mkrd1sg2.retailtechnology.shop/551lgwlbaa5pe/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "qcsh3mkrd1sg2.virtualanalytics.sbs/wWMoU903ry8c439X/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "nixplay.lat/series/saimo-vods/221097",
+        "total": 237250,
+        "statuses": [
+          401,
+          401,
+          401,
+          401,
+          401
+        ]
+      },
+      {
+        "key": "airloo.click:8880/series/20264972071740/185660543698",
+        "total": 252353,
+        "statuses": [
+          403,
+          403,
+          403,
+          403,
+          403
+        ]
+      },
+      {
+        "key": "celoricdn.online/series/Lucas1234/Lucas1234",
+        "total": 6933,
+        "statuses": [
+          403,
+          403,
+          403,
+          403,
+          403
+        ]
+      },
+      {
+        "key": "dorencdn.online/series/43663121/43491296",
+        "total": 6933,
+        "statuses": [
+          403,
+          403,
+          403,
+          403,
+          403
+        ]
+      },
+      {
+        "key": "animesfhd.net/api",
+        "total": 1806,
+        "statuses": [
+          403,
+          403,
+          403,
+          403,
+          403
+        ]
+      },
+      {
+        "key": "stg.gigaclass.top/uploads",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "64.31.23.207/series/96795792/50165825",
+        "total": 10,
+        "statuses": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "key": "g6m5vwc8rl.retailtechnology.shop/galk8e9m4l6if/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "wzrlxfli3szhgr0.publicprofile.cyou/JoPi5lCJAjdyp/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "drrh37sqosrl.distributedplatform.space/iDBng12Dpb7cLNap/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "i60k6cbfsa8z.cloudscalability.space/dwjdqozeoybz/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "27u55xdzmm9q.retailinnovation.shop/JoPi5lCJAjdyp/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "jzddkefw9oeu0.ecommerceenablement.shop/zfrDFVBCJYdZ54KZ/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "i60k6cbfsa8z.assetpricing.cfd/iDBng12Dpb7cLNap/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "drrh37sqosrl.digitalidentity.cyou/galk8e9m4l6if/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "qcsh3mkrd1sg2.individualpresencehub.cyou/wWMoU903ry8c439X/hls3",
+        "total": 2,
+        "statuses": [
+          404,
+          404
+        ]
+      },
+      {
+        "key": "g6m5vwc8rl.platformengineering.space/UuPRIY08TwydO/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "qcsh3mkrd1sg2.brandidentity.cyou/iDBng12Dpb7cLNap/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "qcsh3mkrd1sg2.analyticsengineering.space/UuPRIY08TwydO/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "drrh37sqosrl.virtualmanagement.site/zfrDFVBCJYdZ54KZ/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "qcsh3mkrd1sg2.platformengineering.space/xcjcmoh7mtij/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "27u55xdzmm9q.publicprofile.cyou/KaBi67hJQCaI/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "27u55xdzmm9q.systemorchestration.space/KaBi67hJQCaI/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "jzddkefw9oeu0.enterpriseperformance.sbs/iDBng12Dpb7cLNap/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "cwfuommwagyrfcg6.datawarehousing.space/KaBi67hJQCaI/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "qcsh3mkrd1sg2.ecommerceenablement.shop/yEbrSpZaZQvW6/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "jzddkefw9oeu0.publicprofile.cyou/jubDiYuWLQCqfHI/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "i60k6cbfsa8z.personalshowcase.cyou/iDBng12Dpb7cLNap/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "qcsh3mkrd1sg2.retailtechnology.shop/UuPRIY08TwydO/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "drrh37sqosrl.cloudscalability.space/zfrDFVBCJYdZ54KZ/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "jzddkefw9oeu0.cloudscalability.space/zfrDFVBCJYdZ54KZ/hls3",
+        "total": 2,
+        "statuses": [
+          404,
+          404
+        ]
+      },
+      {
+        "key": "qcsh3mkrd1sg2.assetpricing.cfd/iDBng12Dpb7cLNap/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "27u55xdzmm9q.contentnetwork.shop/KaBi67hJQCaI/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "cv9fqnu812v.infrastructureknowledge.site/KaBi67hJQCaI/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "27u55xdzmm9q.financialforecasting.cfd/JoPi5lCJAjdyp/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "drrh37sqosrl.individualbrandinghub.cyou/jubDiYuWLQCqfHI/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "qcsh3mkrd1sg2.infrastructureknowledge.site/551lgwlbaa5pe/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "jzddkefw9oeu0.individualpresencehub.cyou/wWMoU903ry8c439X/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "cwfuommwagyrfcg6.infrastructureknowledge.site/KaBi67hJQCaI/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "qcsh3mkrd1sg2.enterpriseplanning.sbs/3wegyoxZ9JubI3z/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "vod3.cf.dmcdn.net/sec2(1j7jJ3arEy58F47ZaUCoqcepkXU0Ki1E4ixc8xxLixlVyDr0UAGYi9h2JufLUK-cibPnvohMlOprub7gn53hwgK3VDbTZoiw_BT9EzbUDxg23YF1zO4EIvgXo0pmg6setspfnLCKLMybjMAcLGT4iIc1lDeHpF7-WLXDzuuTIuE)/video",
+        "total": 1,
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "key": "drrh37sqosrl.intelligentautomation.space/g3qezmygwi76p/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "g6m5vwc8rl.cloudscalability.space/dwjdqozeoybz/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "jzddkefw9oeu0.cloudengineering.space/UuPRIY08TwydO/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "drrh37sqosrl.individualbrandinghub.cyou/yEbrSpZaZQvW6/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "jzddkefw9oeu0.socialvisibility.cyou/yEbrSpZaZQvW6/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "i60k6cbfsa8z.enterpriseperformance.sbs/galk8e9m4l6if/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "qcsh3mkrd1sg2.intelligentautomation.space/galk8e9m4l6if/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "i60k6cbfsa8z.publicprofile.cyou/yEbrSpZaZQvW6/hls3",
+        "total": 2,
+        "statuses": [
+          404,
+          404
+        ]
+      },
+      {
+        "key": "jzddkefw9oeu0.professionalimage.cyou/yEbrSpZaZQvW6/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "qcsh3mkrd1sg2.digitalarchitecture.space/3wegyoxZ9JubI3z/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "drrh37sqosrl.organizationaldesign.sbs/3wegyoxZ9JubI3z/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "i60k6cbfsa8z.cloudnativearchitecture.space/zfrDFVBCJYdZ54KZ/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "i60k6cbfsa8z.cloudoperations.space/yEbrSpZaZQvW6/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "g6m5vwc8rl.cloudoperations.space/wWMoU903ry8c439X/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "27u55xdzmm9q.retailinfrastructure.shop/KaBi67hJQCaI/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "jzddkefw9oeu0.individualpresence.cyou/g3qezmygwi76p/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "qcsh3mkrd1sg2.individualpresence.cyou/xcjcmoh7mtij/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "drrh37sqosrl.efficientautomation.site/iDBng12Dpb7cLNap/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "i60k6cbfsa8z.platformresources.site/iDBng12Dpb7cLNap/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "qcsh3mkrd1sg2.cloudscalability.space/UuPRIY08TwydO/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "g6m5vwc8rl.organizationalperformance.sbs/3FjgDmcnea8S35m/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "qcsh3mkrd1sg2.ecommerceplatform.shop/galk8e9m4l6if/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "jzddkefw9oeu0.individualpresencehub.cyou/xcjcmoh7mtij/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "drrh37sqosrl.productdocumentation.site/zfrDFVBCJYdZ54KZ/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "qcsh3mkrd1sg2.personalidentity.cyou/xcjcmoh7mtij/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "wzrlxfli3szhgr0.platformresources.site/JoPi5lCJAjdyp/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "jzddkefw9oeu0.infrastructureknowledge.site/551lgwlbaa5pe/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "i60k6cbfsa8z.cloudscalability.space/galk8e9m4l6if/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "i60k6cbfsa8z.professionalimage.cyou/jubDiYuWLQCqfHI/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "download1348.mediafire.com/f12jek1lr5sgBZwUEsubHftB53MNVOYL2XBanW48I4LY7CDY-KQvcEcRzDeSUuzH1ErVettNJMqiaVm-f4HqTm7zvMMRy_TSdtgfRIOhTKe9lpcCTxCuIXCSNLrULHwApy2vpNevFkAuYTdEFDpxKC7OT85Ej_FLiJr4SbdcfTdezak/ha4zu8jinns9gtf",
+        "total": 1,
+        "statuses": [
+          200
+        ]
+      },
+      {
+        "key": "cv9fqnu812v.analyticsengineering.space/JoPi5lCJAjdyp/hls3",
+        "total": 2,
+        "statuses": [
+          404,
+          404
+        ]
+      },
+      {
+        "key": "jzddkefw9oeu0.contentnetwork.shop/UuPRIY08TwydO/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "drrh37sqosrl.corporatestrategy.sbs/551lgwlbaa5pe/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "jzddkefw9oeu0.ecommerceoperations.shop/dwjdqozeoybz/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "27u55xdzmm9q.infrastructureknowledge.site/KaBi67hJQCaI/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "g6m5vwc8rl.leadershipstrategy.sbs/UuPRIY08TwydO/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "qcsh3mkrd1sg2.retailtechnology.shop/jubDiYuWLQCqfHI/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "jzddkefw9oeu0.creatorpresence.cyou/zfrDFVBCJYdZ54KZ/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "qcsh3mkrd1sg2.personalprofile.cyou/551lgwlbaa5pe/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "drrh37sqosrl.cloudoperations.space/g3qezmygwi76p/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "drrh37sqosrl.analyticsengineering.space/3wegyoxZ9JubI3z/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "qcsh3mkrd1sg2.corporatestrategy.sbs/g3qezmygwi76p/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "g6m5vwc8rl.organizationaldesign.sbs/dwjdqozeoybz/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "wzrlxfli3szhgr0.cloudoperations.space/KaBi67hJQCaI/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "qcsh3mkrd1sg2.retailservices.shop/iDBng12Dpb7cLNap/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "i60k6cbfsa8z.creatorpresence.cyou/551lgwlbaa5pe/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "i60k6cbfsa8z.strategicplanning.sbs/551lgwlbaa5pe/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "i60k6cbfsa8z.automationecosystem.space/wWMoU903ry8c439X/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "cv9fqnu812v.solutiondocumentation.site/KaBi67hJQCaI/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "cwfuommwagyrfcg6.brandidentity.cyou/KaBi67hJQCaI/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "i60k6cbfsa8z.datawarehousing.space/wWMoU903ry8c439X/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "cwfuommwagyrfcg6.enterpriseperformance.sbs/KaBi67hJQCaI/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "jzddkefw9oeu0.solutiondocumentation.site/zfrDFVBCJYdZ54KZ/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "qcsh3mkrd1sg2.automationplatform.space/iDBng12Dpb7cLNap/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "qcsh3mkrd1sg2.businessenablement.sbs/wWMoU903ry8c439X/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "jzddkefw9oeu0.solutiondocumentation.site/wWMoU903ry8c439X/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "jzddkefw9oeu0.portfoliodigital.cyou/xcjcmoh7mtij/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "jzddkefw9oeu0.strategicplanning.sbs/551lgwlbaa5pe/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "g6m5vwc8rl.businessenablement.sbs/iDBng12Dpb7cLNap/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "drrh37sqosrl.digitalarchitecture.space/UuPRIY08TwydO/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "cwfuommwagyrfcg6.organizationalperformance.sbs/JoPi5lCJAjdyp/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "jzddkefw9oeu0.cloudengineering.space/jubDiYuWLQCqfHI/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "qcsh3mkrd1sg2.cloudscalability.space/iDBng12Dpb7cLNap/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "i60k6cbfsa8z.socialvisibility.cyou/3wegyoxZ9JubI3z/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "wzrlxfli3szhgr0.tradingmodels.cfd/KaBi67hJQCaI/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "g6m5vwc8rl.creatorpresence.cyou/yEbrSpZaZQvW6/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "27u55xdzmm9q.solutionportal.site/JoPi5lCJAjdyp/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "i60k6cbfsa8z.ecommerceenablement.shop/xcjcmoh7mtij/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "i60k6cbfsa8z.individualpresencehub.cyou/UuPRIY08TwydO/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "qcsh3mkrd1sg2.solutionportal.site/g3qezmygwi76p/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "qcsh3mkrd1sg2.automationplatform.space/3wegyoxZ9JubI3z/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "qcsh3mkrd1sg2.infrastructuredesign.space/xcjcmoh7mtij/hls3",
+        "total": 2,
+        "statuses": [
+          404,
+          404
+        ]
+      },
+      {
+        "key": "jzddkefw9oeu0.intelligentautomation.space/iDBng12Dpb7cLNap/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "cwfuommwagyrfcg6.organizationalperformance.sbs/KaBi67hJQCaI/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "jzddkefw9oeu0.strategicplanning.sbs/dwjdqozeoybz/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "i60k6cbfsa8z.systemorchestration.space/dwjdqozeoybz/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "cwfuommwagyrfcg6.digitalportfolio.cyou/JoPi5lCJAjdyp/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "jzddkefw9oeu0.businessperformance.sbs/iDBng12Dpb7cLNap/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "jzddkefw9oeu0.cloudengineering.space/551lgwlbaa5pe/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "27u55xdzmm9q.cloudnativearchitecture.space/KaBi67hJQCaI/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "qcsh3mkrd1sg2.mediapresence.cyou/yEbrSpZaZQvW6/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "i60k6cbfsa8z.infrastructureknowledge.site/UuPRIY08TwydO/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "i60k6cbfsa8z.automationinfrastructure.space/551lgwlbaa5pe/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "i60k6cbfsa8z.digitalidentity.cyou/g3qezmygwi76p/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "i60k6cbfsa8z.ecommerceenablement.shop/galk8e9m4l6if/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "jzddkefw9oeu0.infrastructuredesign.space/g3qezmygwi76p/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "cwfuommwagyrfcg6.personalidentity.cyou/KaBi67hJQCaI/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "qcsh3mkrd1sg2.publicprofile.cyou/xcjcmoh7mtij/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "g6m5vwc8rl.cloudnativearchitecture.space/iDBng12Dpb7cLNap/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "drrh37sqosrl.creatorpresence.cyou/g3qezmygwi76p/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "27u55xdzmm9q.organizationaldesign.sbs/JoPi5lCJAjdyp/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      },
+      {
+        "key": "i60k6cbfsa8z.developmentportal.site/3wegyoxZ9JubI3z/hls3",
+        "total": 1,
+        "statuses": [
+          404
+        ]
+      }
+    ],
+    "item_urls_tested": 50000,
+    "item_urls_dead": 999,
+    "removed_variants": 565798,
+    "removed_items": 88202,
+    "cached_dead_urls": 1253
+  },
+  "taxonomy": {
+    "total": 448023,
+    "other_items": 47550,
+    "sections": {
+      "TV": {
+        "total": 2332,
+        "categories": {
+          "Abertos": 229,
+          "Esportes": 277,
+          "Notícias": 81,
+          "Infantil": 426,
+          "Documentários": 70,
+          "Entretenimento": 295,
+          "Variedades": 65,
+          "Música": 29,
+          "Religiosos": 27,
+          "Educativo": 4,
+          "Internacional": 46,
+          "Regionais": 206,
+          "Outros": 577
+        }
+      },
+      "Filmes": {
+        "total": 67860,
+        "categories": {
+          "Ação": 5053,
+          "Aventura": 589,
+          "Animação": 2380,
+          "Comédia": 6171,
+          "Crime": 1134,
+          "Documentário": 1908,
+          "Drama": 7237,
+          "Família": 869,
+          "Fantasia": 936,
+          "Ficção Científica": 425,
+          "Guerra": 350,
+          "Mistério": 419,
+          "Romance": 1774,
+          "Suspense": 2088,
+          "Terror": 3658,
+          "Faroeste": 395,
+          "Ficção": 588,
+          "Lançamentos": 13249,
+          "Nacional": 2045,
+          "Religiosos": 178,
+          "Outros": 16414
+        }
+      },
+      "Séries": {
+        "total": 377831,
+        "categories": {
+          "Netflix": 33878,
+          "Prime Video": 27069,
+          "Disney+": 16608,
+          "Max": 18168,
+          "Apple TV+": 6465,
+          "Paramount+": 9279,
+          "Globoplay": 19495,
+          "Crunchyroll": 7252,
+          "Star+": 4113,
+          "Discovery+": 7598,
+          "MGM+": 171,
+          "AMC+": 82,
+          "DirecTV": 3095,
+          "Funimation": 982,
+          "Claro Video": 216,
+          "Pluto TV": 122,
+          "Anime": 21740,
+          "Doramas": 30140,
+          "Novelas": 68719,
+          "Turcas": 34434,
+          "Nacional": 288,
+          "Ação": 3685,
+          "Animação": 4630,
+          "Comédia": 6032,
+          "Crime": 4177,
+          "Documentário": 866,
+          "Drama": 8577,
+          "Família": 59,
+          "Mistério": 109,
+          "Suspense": 1,
+          "Outros": 30559,
+          "Ficção": 8848,
+          "Guerra": 6,
+          "Shows": 316,
+          "Infantil": 52
+        }
+      }
+    }
+  }
+}
